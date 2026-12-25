@@ -2,15 +2,15 @@
 <rss version="2.0">
     <channel>
         <title>大家好</title>
-        <link>https://mikufan-haoye.github.io/project</link>
+        <link>https://mikufan-haoye.github.io</link>
         <description>neuro是神</description>
         <language>zh-TW</language>
         <pubDate>Sat, 26 Dec 2026 03:08:58 +0800</pubDate>
         <lastBuildDate>Sat, 26 Dec 2026 03:08:58 +0800</lastBuildDate>
         <item>
-            <guid isPermalink="true">https://mikufan-haoye.github.io/project/2026/12/26/%E5%BB%BA%E7%AB%8B%E7%B6%B2%E7%AB%99/</guid>
+            <guid isPermalink="true">https://mikufan-haoye.github.io/2026/12/26/%E5%BB%BA%E7%AB%8B%E7%B6%B2%E7%AB%99/</guid>
             <title>建立網站</title>
-            <link>https://mikufan-haoye.github.io/project/2026/12/26/%E5%BB%BA%E7%AB%8B%E7%B6%B2%E7%AB%99/</link>
+            <link>https://mikufan-haoye.github.io/2026/12/26/%E5%BB%BA%E7%AB%8B%E7%B6%B2%E7%AB%99/</link>
             <pubDate>Sat, 26 Dec 2026 03:08:58 +0800</pubDate>
             <description><![CDATA[ &lt;h3 id=&#34;原因&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#原因&#34;&gt;#&lt;/a&gt; 原因&lt;/h3&gt;
 &lt;p&gt;剛好看到有朋友有要開始做&lt;br /&gt;
@@ -33,9 +33,9 @@
  ]]></description>
         </item>
         <item>
-            <guid isPermalink="true">https://mikufan-haoye.github.io/project/2026/12/26/hello-world/</guid>
+            <guid isPermalink="true">https://mikufan-haoye.github.io/2026/12/26/hello-world/</guid>
             <title>Hello World</title>
-            <link>https://mikufan-haoye.github.io/project/2026/12/26/hello-world/</link>
+            <link>https://mikufan-haoye.github.io/2026/12/26/hello-world/</link>
             <pubDate>Sat, 26 Dec 2026 02:20:05 +0800</pubDate>
             <description><![CDATA[ &lt;p&gt;Welcome to &lt;a href=&#34;https://hexo.io/&#34;&gt;Hexo&lt;/a&gt;! This is your very first post. Check &lt;a href=&#34;https://hexo.io/docs/&#34;&gt;documentation&lt;/a&gt; for more info. If you get any problems when using Hexo, you can find the answer in &lt;a href=&#34;https://hexo.io/docs/troubleshooting.html&#34;&gt;troubleshooting&lt;/a&gt; or you can ask me on &lt;a href=&#34;https://github.com/hexojs/hexo/issues&#34;&gt;GitHub&lt;/a&gt;.&lt;/p&gt;
 &lt;h2 id=&#34;quick-start&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#quick-start&#34;&gt;#&lt;/a&gt; Quick Start&lt;/h2&gt;
