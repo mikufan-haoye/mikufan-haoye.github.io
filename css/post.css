@@ -1050,7 +1050,7 @@ h3,
 h4,
 h5,
 h6 {
-  font-family: 'Mulish', 'Noto Serif SC', 'Noto Serif JP', 'Mulish', -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-family: 'Mulish', 'Noto Serif SC', 'Fredericka the Great', 'Mulish', -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
   font-weight: bold;
   line-height: 1.5;
   margin: 1.25rem 0 0.9375rem;
@@ -1061,7 +1061,7 @@ h3.title,
 h4.title,
 h5.title,
 h6.title {
-  font-family: 'Mulish', 'Noto Serif JP', 'Noto Serif SC', 'Mulish', -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-family: 'Mulish', 'Fredericka the Great', 'Noto Serif SC', 'Mulish', -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
 }
 a {
   border: none;
@@ -1799,7 +1799,7 @@ main >.inner {
   line-height: 1.2;
 }
 #brand h1 {
-  font-size: 2.5em;
+  font-size: 3.9em;
   letter-spacing: 0.125rem;
 }
 #brand .artboard + h1 {
@@ -1840,7 +1840,7 @@ main >.inner {
 }
 @media (max-width: 413px) {
   #brand .artboard {
-    font-size: 2.5em;
+    font-size: 3.9em;
   }
 }
 #tool {
@@ -3966,7 +3966,7 @@ use.stop-animation {
 }
 .links .item .title {
   margin: 0.5rem 0;
-  font-family: 'Mulish', 'Noto Serif JP', 'Noto Serif SC', 'Mulish', -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-family: 'Mulish', 'Fredericka the Great', 'Noto Serif SC', 'Mulish', -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
   font-weight: bold;
   color: var(--bg-color);
   border: none;
