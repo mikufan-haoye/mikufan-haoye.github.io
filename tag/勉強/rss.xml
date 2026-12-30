@@ -1,0 +1,87 @@
+<?xml version="1.0"?>
+<rss version="2.0">
+    <channel>
+        <title>大家好 • Posts by &#34;勉強&#34; tag</title>
+        <link>https://mikufan-haoye.github.io</link>
+        <description>neuro是神</description>
+        <language>zh-TW</language>
+        <pubDate>Wed, 30 Dec 2026 07:28:50 +0800</pubDate>
+        <lastBuildDate>Wed, 30 Dec 2026 07:28:50 +0800</lastBuildDate>
+        <category>勉強</category>
+        <category>日記</category>
+        <item>
+            <guid isPermalink="true">https://mikufan-haoye.github.io/2026/12/30/DC%E6%A9%9F%E5%99%A8%E4%BA%BA/</guid>
+            <title>DC機器人</title>
+            <link>https://mikufan-haoye.github.io/2026/12/30/DC%E6%A9%9F%E5%99%A8%E4%BA%BA/</link>
+            <category>勉強</category>
+            <pubDate>Wed, 30 Dec 2026 07:28:50 +0800</pubDate>
+            <description><![CDATA[ &lt;h3 id=&#34;前言&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#前言&#34;&gt;#&lt;/a&gt; 前言&lt;/h3&gt;
+&lt;p&gt;其實國中的時候就有想要做了吧&lt;/p&gt;
+&lt;p&gt;&lt;span id=&#34;more&#34;&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;但好像有個瓶頸一直卡住&lt;br /&gt;
+那時候也沒AI可以問&lt;br /&gt;
+放著放著就忘了&lt;/p&gt;
+&lt;p&gt;其實有點懷念那時候查資料的 過程?&lt;/p&gt;
+&lt;p&gt;那時候查到的東西要自己拉下來做滿常會出現bug的&lt;/p&gt;
+&lt;p&gt;套件沒裝、版本不對、或是檔案名稱錯了&lt;br /&gt;
+反正一大堆奇奇怪怪的原因&lt;/p&gt;
+&lt;p&gt;但是自己de完bug最後搞到真的能動的時候&lt;br /&gt;
+那個成就感真的很爽&lt;/p&gt;
+&lt;p&gt;現在真的就是把log貼上去&lt;br /&gt;
+欸欸哪裡有問題&lt;br /&gt;
+再去那裡改&lt;/p&gt;
+&lt;p&gt;claude更誇張直接叫他自己看自己改&lt;br /&gt;
+&lt;img loading=&#34;lazy&#34; src=&#34;https://i.meee.com.tw/Zg26JH5.png&#34; alt=&#34;&#34; /&gt;&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h3 id=&#34;正文&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#正文&#34;&gt;#&lt;/a&gt; 正文&lt;/h3&gt;
+&lt;p&gt;經過我多個時辰的討論與發想&lt;s&gt;和燒偷肯&lt;/s&gt;&lt;br /&gt;
+&lt;img loading=&#34;lazy&#34; src=&#34;https://i.meee.com.tw/eyJlthg.png&#34; alt=&#34;&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;搞出來一個本機的機器人了&lt;/p&gt;
+&lt;p&gt;看看之後要不要再讓他搞點agent的權力&lt;br /&gt;
+我有事的時候能叫他翻我電腦找檔案之類的(為什麼不開遠端就好了)&lt;/p&gt;
+&lt;p&gt;後面還叫他把一些簡單的功能分出來&lt;br /&gt;
+推上github之後他還幫我找到一個FadeHost能免費架機器人&lt;/p&gt;
+&lt;p&gt;放出來也怪怪的就不貼連結了&lt;br /&gt;
+雖然我也不確定什麼時候會用到他&lt;/p&gt;
+&lt;p&gt;但就當成一個我有做事的里程碑吧&lt;br /&gt;
+反正是免費的 也有一些奇怪的功能 還放了我的gemini api&lt;/p&gt;
+&lt;p&gt;只當成一個聊天機器人也還是夠用的(&lt;/p&gt;
+&lt;p&gt;主要是其實也想不到要加什麼了&lt;br /&gt;
+常用的都有其他東西能用&lt;br /&gt;
+不想要又換一個地方&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h5 id=&#34;bgm-moechakkafire-エレンジョーcv若山詩音&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#bgm-moechakkafire-エレンジョーcv若山詩音&#34;&gt;#&lt;/a&gt; BGM: &lt;a href=&#34;https://open.spotify.com/track/7pVc3c7kJFVvT25jqByN82&#34;&gt;MoeChakkaFire エレン・ジョー(CV:若山詩音)&lt;/a&gt;&lt;/h5&gt;
+ ]]></description>
+        </item>
+        <item>
+            <guid isPermalink="true">https://mikufan-haoye.github.io/2026/12/26/%E5%BB%BA%E7%AB%8B%E7%B6%B2%E7%AB%99/</guid>
+            <title>建立網站</title>
+            <link>https://mikufan-haoye.github.io/2026/12/26/%E5%BB%BA%E7%AB%8B%E7%B6%B2%E7%AB%99/</link>
+            <category>勉強</category>
+            <pubDate>Sat, 26 Dec 2026 03:08:58 +0800</pubDate>
+            <description><![CDATA[ &lt;h3 id=&#34;原因&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#原因&#34;&gt;#&lt;/a&gt; 原因&lt;/h3&gt;
+&lt;p&gt;剛好看到有朋友有要開始做&lt;br /&gt;
+其實自己之前是有想要但就是沒那個動力&lt;/p&gt;
+&lt;p&gt;&lt;span id=&#34;more&#34;&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://www.threads.com/share/IDwEn-p4h&#34;&gt;https://www.threads.com/share/IDwEn-p4h&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;刷到這篇文之後又更有興趣了&lt;/p&gt;
+&lt;h3 id=&#34;怎麼開始&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#怎麼開始&#34;&gt;#&lt;/a&gt; 怎麼開始&lt;/h3&gt;
+&lt;p&gt;原本還是去網路上找文章&lt;br /&gt;
+就像我之前想學新東西的時候&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://juejin.cn/post/7331575219957022772&#34;&gt;从零开始搭建Hexo + shokaX主题&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;但後來發現其實丟給AI生步驟比較快(&lt;/p&gt;
+&lt;h3 id=&#34;工具&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#工具&#34;&gt;#&lt;/a&gt; 工具&lt;/h3&gt;
+&lt;p&gt;這篇文教的是Hexo + shokaX&lt;br /&gt;
+然後再推上github的靜態網站&lt;/p&gt;
+&lt;p&gt;因為剛好看到hexo用的是markdown&lt;/p&gt;
+&lt;p&gt;太好了我高中學了幾個月的東西終於用的到了&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://hackmd.io/s/tutorials-tw&#34;&gt;一些markdown語法&lt;/a&gt;&lt;br /&gt;
+&lt;a href=&#34;https://hackmd.io/c/tutorials-tw/https%3A%2F%2Fhackmd.io%2F6IvLHu4tRrSz6DChIXxjzA%2Fpublish&#34;&gt;書本&lt;/a&gt;&lt;br /&gt;
+&lt;a href=&#34;https://hackmd.io/@sysprog/B1RwlM85Z&#34;&gt;LaTeX&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://mikufan-haoye.github.io/Chen-Shih-Wei/&#34;&gt;之前做的奇怪東西&lt;/a&gt;&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h5 id=&#34;bgm-switch-it-up&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#bgm-switch-it-up&#34;&gt;#&lt;/a&gt; BGM: &lt;a href=&#34;https://open.spotify.com/track/0xWYdYqENtxf87Ym4OheZl&#34;&gt;Switch It Up&lt;/a&gt;&lt;/h5&gt;
+ ]]></description>
+        </item>
+    </channel>
+</rss>

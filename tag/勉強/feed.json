@@ -1,0 +1,28 @@
+{
+    "version": "https://jsonfeed.org/version/1",
+    "title": "大家好 • All posts by \"勉強\" tag",
+    "description": "neuro是神",
+    "home_page_url": "https://mikufan-haoye.github.io",
+    "items": [
+        {
+            "id": "https://mikufan-haoye.github.io/2026/12/30/DC%E6%A9%9F%E5%99%A8%E4%BA%BA/",
+            "url": "https://mikufan-haoye.github.io/2026/12/30/DC%E6%A9%9F%E5%99%A8%E4%BA%BA/",
+            "title": "DC機器人",
+            "date_published": "2026-12-29T23:28:50.000Z",
+            "content_html": "<h3 id=\"前言\"><a class=\"anchor\" href=\"#前言\">#</a> 前言</h3>\n<p>其實國中的時候就有想要做了吧</p>\n<p><span id=\"more\"></span></p>\n<p>但好像有個瓶頸一直卡住<br />\n那時候也沒AI可以問<br />\n放著放著就忘了</p>\n<p>其實有點懷念那時候查資料的 過程?</p>\n<p>那時候查到的東西要自己拉下來做滿常會出現bug的</p>\n<p>套件沒裝、版本不對、或是檔案名稱錯了<br />\n反正一大堆奇奇怪怪的原因</p>\n<p>但是自己de完bug最後搞到真的能動的時候<br />\n那個成就感真的很爽</p>\n<p>現在真的就是把log貼上去<br />\n欸欸哪裡有問題<br />\n再去那裡改</p>\n<p>claude更誇張直接叫他自己看自己改<br />\n<img loading=\"lazy\" src=\"https://i.meee.com.tw/Zg26JH5.png\" alt=\"\" /></p>\n<hr />\n<h3 id=\"正文\"><a class=\"anchor\" href=\"#正文\">#</a> 正文</h3>\n<p>經過我多個時辰的討論與發想<s>和燒偷肯</s><br />\n<img loading=\"lazy\" src=\"https://i.meee.com.tw/eyJlthg.png\" alt=\"\" /></p>\n<p>搞出來一個本機的機器人了</p>\n<p>看看之後要不要再讓他搞點agent的權力<br />\n我有事的時候能叫他翻我電腦找檔案之類的(為什麼不開遠端就好了)</p>\n<p>後面還叫他把一些簡單的功能分出來<br />\n推上github之後他還幫我找到一個FadeHost能免費架機器人</p>\n<p>放出來也怪怪的就不貼連結了<br />\n雖然我也不確定什麼時候會用到他</p>\n<p>但就當成一個我有做事的里程碑吧<br />\n反正是免費的 也有一些奇怪的功能 還放了我的gemini api</p>\n<p>只當成一個聊天機器人也還是夠用的(</p>\n<p>主要是其實也想不到要加什麼了<br />\n常用的都有其他東西能用<br />\n不想要又換一個地方</p>\n<hr />\n<h5 id=\"bgm-moechakkafire-エレンジョーcv若山詩音\"><a class=\"anchor\" href=\"#bgm-moechakkafire-エレンジョーcv若山詩音\">#</a> BGM: <a href=\"https://open.spotify.com/track/7pVc3c7kJFVvT25jqByN82\">MoeChakkaFire エレン・ジョー(CV:若山詩音)</a></h5>\n",
+            "tags": [
+                "勉強"
+            ]
+        },
+        {
+            "id": "https://mikufan-haoye.github.io/2026/12/26/%E5%BB%BA%E7%AB%8B%E7%B6%B2%E7%AB%99/",
+            "url": "https://mikufan-haoye.github.io/2026/12/26/%E5%BB%BA%E7%AB%8B%E7%B6%B2%E7%AB%99/",
+            "title": "建立網站",
+            "date_published": "2026-12-25T19:08:58.000Z",
+            "content_html": "<h3 id=\"原因\"><a class=\"anchor\" href=\"#原因\">#</a> 原因</h3>\n<p>剛好看到有朋友有要開始做<br />\n其實自己之前是有想要但就是沒那個動力</p>\n<p><span id=\"more\"></span></p>\n<p><a href=\"https://www.threads.com/share/IDwEn-p4h\">https://www.threads.com/share/IDwEn-p4h</a></p>\n<p>刷到這篇文之後又更有興趣了</p>\n<h3 id=\"怎麼開始\"><a class=\"anchor\" href=\"#怎麼開始\">#</a> 怎麼開始</h3>\n<p>原本還是去網路上找文章<br />\n就像我之前想學新東西的時候</p>\n<p><a href=\"https://juejin.cn/post/7331575219957022772\">从零开始搭建Hexo + shokaX主题</a></p>\n<p>但後來發現其實丟給AI生步驟比較快(</p>\n<h3 id=\"工具\"><a class=\"anchor\" href=\"#工具\">#</a> 工具</h3>\n<p>這篇文教的是Hexo + shokaX<br />\n然後再推上github的靜態網站</p>\n<p>因為剛好看到hexo用的是markdown</p>\n<p>太好了我高中學了幾個月的東西終於用的到了</p>\n<p><a href=\"https://hackmd.io/s/tutorials-tw\">一些markdown語法</a><br />\n<a href=\"https://hackmd.io/c/tutorials-tw/https%3A%2F%2Fhackmd.io%2F6IvLHu4tRrSz6DChIXxjzA%2Fpublish\">書本</a><br />\n<a href=\"https://hackmd.io/@sysprog/B1RwlM85Z\">LaTeX</a></p>\n<p><a href=\"https://mikufan-haoye.github.io/Chen-Shih-Wei/\">之前做的奇怪東西</a></p>\n<hr />\n<h5 id=\"bgm-switch-it-up\"><a class=\"anchor\" href=\"#bgm-switch-it-up\">#</a> BGM: <a href=\"https://open.spotify.com/track/0xWYdYqENtxf87Ym4OheZl\">Switch It Up</a></h5>\n",
+            "tags": [
+                "勉強"
+            ]
+        }
+    ]
+}
