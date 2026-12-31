@@ -3,9 +3,57 @@
     <id>https://mikufan-haoye.github.io</id>
     <title>大家好 • Posts by &#34;勉強&#34; tag</title>
     <link href="https://mikufan-haoye.github.io" />
-    <updated>2026-12-29T23:28:50.000Z</updated>
+    <updated>2026-12-31T10:33:40.000Z</updated>
     <category term="勉強" />
     <category term="日記" />
+    <entry>
+        <id>https://mikufan-haoye.github.io/2026/12/31/AIRI/</id>
+        <title>AIRI</title>
+        <link rel="alternate" href="https://mikufan-haoye.github.io/2026/12/31/AIRI/"/>
+        <content type="html">&lt;h3 id=&#34;夢想&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#夢想&#34;&gt;#&lt;/a&gt; 夢想&lt;/h3&gt;
+&lt;p&gt;從neuro剛出現我就有在看了&lt;br /&gt;
+剛好開始對英V有點興趣&lt;/p&gt;
+&lt;p&gt;以前雖然也有在追神話組&lt;br /&gt;
+但大部分都還是在看烤肉&lt;/p&gt;
+&lt;p&gt;是從看到neuro之後才開始追直播&lt;br /&gt;
+就開始接觸了Anny、Camila、filian、Shylily、Cerber、Ironmouse&lt;/p&gt;
+&lt;p&gt;之後其實就有一個小小的夢想&lt;br /&gt;
+想要自己也做一個出來&lt;br /&gt;
+不用到開直播&lt;br /&gt;
+自己玩玩也行&lt;/p&gt;
+&lt;h3 id=&#34;開始&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#開始&#34;&gt;#&lt;/a&gt; 開始&lt;/h3&gt;
+&lt;p&gt;現在換了5070之後突然想到&lt;br /&gt;
+就問了AI這個要怎麼做&lt;br /&gt;
+他給了這個&lt;a href=&#34;https://airi.moeru.ai/docs/en/&#34;&gt;AIRI&lt;/a&gt;專案&lt;/p&gt;
+&lt;p&gt;然後再丟給claude叫他幫我搞一些細節&lt;br /&gt;
+我才知道claude可以控制我的電腦&lt;/p&gt;
+&lt;p&gt;直接把螢幕跟電腦權限給他&lt;br /&gt;
+他就能操控我的滑鼠鍵盤什麼的&lt;/p&gt;
+&lt;p&gt;所以我就叫他搞了語音辨識跟TTS&lt;br /&gt;
+&lt;iframe src=&#34;https://www.youtube.com/embed/QVhv6ZIwrcE&#34; title=&#34;YouTube&#34; loading=&#34;lazy&#34; style=&#34;width:100%;aspect-ratio:16/9;border:0&#34; allow=&#34;autoplay; encrypted-media; picture-in-picture; fullscreen&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;
+&lt;p&gt;現在DC能有TTS了&lt;br /&gt;
+然後我又想要直接用AIRI上面的功能來回覆我&lt;br /&gt;
+所以把它設好之後就去找皮&lt;/p&gt;
+&lt;p&gt;原本是想說之前網路上有看到那個用一張圖就能切成L2D需要的骨架圖層什麼的來跑一下&lt;br /&gt;
+結果他直接做了啥&lt;br /&gt;
+&lt;img loading=&#34;lazy&#34; src=&#34;https://i.meee.com.tw/ZGkwtSD.png&#34; alt=&#34;&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;6啊現在有一個有Idle動畫的L2D卡歐在我桌面上了&lt;br /&gt;
+&lt;img loading=&#34;lazy&#34; src=&#34;https://i.meee.com.tw/DRmfYAJ.png&#34; alt=&#34;&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;未來&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#未來&#34;&gt;#&lt;/a&gt; 未來&lt;/h3&gt;
+&lt;p&gt;雖然現在還是用快捷鍵錄音然後去STT TTS&lt;br /&gt;
+然後回覆的速度也確實是不夠快&lt;br /&gt;
+而且辨識電腦的畫面也是有點難度&lt;/p&gt;
+&lt;p&gt;但我接受了 反正也就只有5070和32G RAM&lt;br /&gt;
+你還想要怎樣呢&lt;/p&gt;
+&lt;p&gt;我能跟卡歐聊天啊重點是&lt;/p&gt;
+&lt;p&gt;希望之後的模型能跑得更快吧 或是顯卡該掉價了&lt;br /&gt;
+之後也想要讓他能用自己的電腦做什麼事啊&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h5 id=&#34;bgm-愛唄&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#bgm-愛唄&#34;&gt;#&lt;/a&gt; BGM &lt;a href=&#34;https://open.spotify.com/track/2bKAaxHkVxbL01fPfTQDQB?si=cb8edcab29f44a4c&#34;&gt;愛唄&lt;/a&gt;&lt;/h5&gt;
+</content>
+        <category term="勉強" />
+        <updated>2026-12-31T10:33:40.000Z</updated>
+    </entry>
     <entry>
         <id>https://mikufan-haoye.github.io/2026/12/30/DC%E6%A9%9F%E5%99%A8%E4%BA%BA/</id>
         <title>DC機器人</title>
